@@ -1,5 +1,15 @@
 [
   {
+    "id": "11111111-1111-4111-8111-111111111111",
+    "title": "Design RESTful API Schema",
+    "description": "Define endpoints, query parameters, and JSON response models for the task management service.",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2026-11-10T17:00:00.000Z",
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "updatedAt": "2026-11-02T14:30:00.000Z"
+  },
+  {
     "id": "22222222-2222-4222-8222-222222222222",
     "title": "Implement Frontend Task Dashboard",
     "description": "Build responsive task cards, filter controls, modal dialogs, and toast notifications using vanilla JS.",
@@ -40,103 +50,93 @@
     "updatedAt": "2026-11-10T16:00:00.000Z"
   },
   {
-    "id": "eb3e4b41-aaed-4312-850e-abb5fd65148e",
-    "title": "Rapid Test Task #0",
-    "description": "Testing write queue integrity under rapid concurrent load #0",
+    "id": "c58aea2c-e9d1-48d7-92f2-94699d7291d4",
+    "title": "Concurrent Worker Task #7",
+    "description": "Stress testing serialized file writes under load - Task 7",
     "status": "pending",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.655Z",
-    "updatedAt": "2026-11-13T09:47:58.655Z"
+    "createdAt": "2026-11-29T03:24:16.603Z",
+    "updatedAt": "2026-11-29T03:24:16.603Z"
   },
   {
-    "id": "ab61dbd1-44fc-41ba-ada5-cbe71d0d392e",
-    "title": "Rapid Test Task #1",
-    "description": "Testing write queue integrity under rapid concurrent load #1",
-    "status": "pending",
+    "id": "2ae1b563-eb73-4ddc-8a5d-6aad56f3d6ba",
+    "title": "Concurrent Worker Task #8",
+    "description": "Stress testing serialized file writes under load - Task 8",
+    "status": "in-progress",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.714Z",
-    "updatedAt": "2026-11-13T09:47:58.714Z"
+    "createdAt": "2026-11-29T03:24:16.608Z",
+    "updatedAt": "2026-11-29T03:24:16.608Z"
   },
   {
-    "id": "b593a7ae-850b-402e-b094-de118709ca84",
-    "title": "Rapid Test Task #2",
-    "description": "Testing write queue integrity under rapid concurrent load #2",
+    "id": "b648a317-62fa-402a-a68c-987c777a2ef6",
+    "title": "Concurrent Worker Task #9",
+    "description": "Stress testing serialized file writes under load - Task 9",
     "status": "pending",
-    "priority": "medium",
+    "priority": "high",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.725Z",
-    "updatedAt": "2026-11-13T09:47:58.725Z"
+    "createdAt": "2026-11-29T03:24:16.613Z",
+    "updatedAt": "2026-11-29T03:24:16.613Z"
   },
   {
-    "id": "a5bbce18-b5f8-4d80-93bd-ea9d6099d210",
-    "title": "Rapid Test Task #3",
-    "description": "Testing write queue integrity under rapid concurrent load #3",
-    "status": "pending",
+    "id": "89ff31d8-6ba4-46e6-ad57-584e8c8debdf",
+    "title": "Concurrent Worker Task #10",
+    "description": "Stress testing serialized file writes under load - Task 10",
+    "status": "in-progress",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.734Z",
-    "updatedAt": "2026-11-13T09:47:58.734Z"
+    "createdAt": "2026-11-29T03:24:16.619Z",
+    "updatedAt": "2026-11-29T03:24:16.619Z"
   },
   {
-    "id": "382f38cf-f5af-4197-83ca-50b733de9488",
-    "title": "Rapid Test Task #4",
-    "description": "Testing write queue integrity under rapid concurrent load #4",
+    "id": "820adac5-4b15-462f-9ba9-edcdef693baf",
+    "title": "Concurrent Worker Task #11",
+    "description": "Stress testing serialized file writes under load - Task 11",
     "status": "pending",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.737Z",
-    "updatedAt": "2026-11-13T09:47:58.737Z"
+    "createdAt": "2026-11-29T03:24:16.625Z",
+    "updatedAt": "2026-11-29T03:24:16.625Z"
   },
   {
-    "id": "48be0769-c226-4e62-99f5-7c34c580afa2",
-    "title": "Rapid Test Task #5",
-    "description": "Testing write queue integrity under rapid concurrent load #5",
-    "status": "pending",
-    "priority": "medium",
+    "id": "f2148fb5-3235-491c-ab8f-7e14755db69c",
+    "title": "Concurrent Worker Task #12",
+    "description": "Stress testing serialized file writes under load - Task 12",
+    "status": "in-progress",
+    "priority": "high",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.741Z",
-    "updatedAt": "2026-11-13T09:47:58.741Z"
+    "createdAt": "2026-11-29T03:24:16.630Z",
+    "updatedAt": "2026-11-29T03:24:16.630Z"
   },
   {
-    "id": "44e48622-09ba-4094-9cae-b694f0c1ead6",
-    "title": "Rapid Test Task #6",
-    "description": "Testing write queue integrity under rapid concurrent load #6",
+    "id": "b3ca6113-3f46-4bc0-baec-f1366e0caa84",
+    "title": "Concurrent Worker Task #13",
+    "description": "Stress testing serialized file writes under load - Task 13",
     "status": "pending",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.744Z",
-    "updatedAt": "2026-11-13T09:47:58.744Z"
+    "createdAt": "2026-11-29T03:24:16.637Z",
+    "updatedAt": "2026-11-29T03:24:16.637Z"
   },
   {
-    "id": "2c437b7d-db53-4abe-ac1e-6b23d6fd9919",
-    "title": "Rapid Test Task #7",
-    "description": "Testing write queue integrity under rapid concurrent load #7",
-    "status": "pending",
+    "id": "00050c55-a7f1-4d97-a7af-c929d5e021f9",
+    "title": "Concurrent Worker Task #14",
+    "description": "Stress testing serialized file writes under load - Task 14",
+    "status": "in-progress",
     "priority": "medium",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.747Z",
-    "updatedAt": "2026-11-13T09:47:58.747Z"
+    "createdAt": "2026-11-29T03:24:16.643Z",
+    "updatedAt": "2026-11-29T03:24:16.643Z"
   },
   {
-    "id": "f660d732-da6e-46af-af35-51979d041837",
-    "title": "Rapid Test Task #8",
-    "description": "Testing write queue integrity under rapid concurrent load #8",
+    "id": "8d03ed31-ac61-4971-bb90-05c018ca2f3d",
+    "title": "Concurrent Worker Task #15",
+    "description": "Stress testing serialized file writes under load - Task 15",
     "status": "pending",
-    "priority": "medium",
+    "priority": "high",
     "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.751Z",
-    "updatedAt": "2026-11-13T09:47:58.751Z"
-  },
-  {
-    "id": "2d69b23d-7490-4f5b-a947-50d007a5a9ed",
-    "title": "Rapid Test Task #9",
-    "description": "Testing write queue integrity under rapid concurrent load #9",
-    "status": "pending",
-    "priority": "medium",
-    "dueDate": null,
-    "createdAt": "2026-11-13T09:47:58.753Z",
-    "updatedAt": "2026-11-13T09:47:58.753Z"
+    "createdAt": "2026-11-29T03:24:16.648Z",
+    "updatedAt": "2026-11-29T03:24:16.648Z"
   }
 ]
